@@ -11,8 +11,8 @@
   },
   "dependencies": {
     "@elma/shared": "workspace:*",
-    "mqtt": "^5.14.0",
-    "ws": "^8.18.0"
+    "mqtt": "^5.17.0",
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@types/ws": "^8.18.0"
