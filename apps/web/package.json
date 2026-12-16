@@ -12,8 +12,8 @@
   },
   "dependencies": {
     "@elma/shared": "workspace:*",
-    "@simplewebauthn/browser": "^14.0.0",
-    "lucide-react": "^1.52.0",
+    "@simplewebauthn/browser": "^14.2.0",
+    "lucide-react": "^1.91.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
   },
